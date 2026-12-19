@@ -1,0 +1,26 @@
+# Mirari Miracle Water & Miracle Oil
+
+> Mirari Springs sells Mirari Miracle Water, a natural mineral spring water in three sizes (250 ml, 750 ml, 5 L), and Mirari Miracle Oil, a cold-pressed body oil. Both are ordered on one page and delivered chilled in about 30 minutes between 7 AM and 11 PM. This file summarizes the public product page for AI assistants. It is not a medical source.
+
+Key facts:
+- Source: Spring No. 7 on the Mirari Ridge; the water rises under its own pressure and is not treated, filtered or fortified.
+- Journey: rain and snow sink through about 40 m of mineral rock, rise at the spring, are lab-checked, and are bottled in glass within 4 hours.
+- Mineral profile per litre: bicarbonates 180 mg, calcium 84 mg, magnesium 42 mg, silica 31 mg, sodium 18 mg, potassium 12 mg; total dissolved solids 367 mg; pH 7.9.
+- Water sizes and prices: The Sip 250 ml ($12), The Bottle 750 ml ($29), The Reserve 5 L ($89).
+- Miracle Oil sizes and prices: 30 ml ($24) and 100 ml ($59).
+- Delivery: about 30 minutes from local micro-hubs, free on orders over $35.
+- Health note: the products are not medicines and do not heal disease. Traditional uses and customer stories are not medical advice; anyone who is unwell should see a doctor.
+
+## Sections
+
+- [Shop: three sizes of Miracle Water and two sizes of Miracle Oil](index.html#shop): prices, unit prices and what each size is for.
+- [The journey](index.html#journey): the four steps from spring to doorstep.
+- [Healing and wellness uses](index.html#benefits): traditional uses for hydration, digestion, skin and massage, with a disclaimer.
+- [Why it is special](index.html#why): untreated water, stable minerals, glass bottles, batch numbering and the mineral table.
+- [Reviews](index.html#reviews): three short customer quotes.
+- [FAQ](index.html#faq): sizes, delivery, storage, ingredients and what the water can and cannot do.
+
+## Optional
+
+- [Contact](mailto:hello@mirari.example): email for order and wholesale questions.
+- [Mirari Springs home](index.html): the full page this file summarizes.
