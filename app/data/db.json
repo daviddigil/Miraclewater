@@ -1,0 +1,111 @@
+{
+  "settings": {
+    "shopName": "Mirari Springs India",
+    "freeShipOver": 499,
+    "deliveryMinutes": 30,
+    "openHours": "7 AM – 11 PM IST",
+    "codEnabled": true,
+    "upiId": "mirari@upi",
+    "adminUser": "admin",
+    "adminPass": "mirari2026"
+  },
+  "products": [
+    {
+      "id": "w250",
+      "name": "The Sip",
+      "sub": "Miracle Water · 250 ml",
+      "category": "water",
+      "price": 199,
+      "mrp": 249,
+      "stock": 120,
+      "active": true,
+      "tag": "Trial size",
+      "image": "/img/water-250.jpg",
+      "bullets": [
+        "Trial size, perfect for a handbag",
+        "One refreshing serving, chilled"
+      ]
+    },
+    {
+      "id": "w750",
+      "name": "The Bottle",
+      "sub": "Miracle Water · 750 ml",
+      "category": "water",
+      "price": 399,
+      "mrp": 499,
+      "stock": 80,
+      "active": true,
+      "tag": "Most loved",
+      "image": "/img/water-750.jpg",
+      "bullets": [
+        "Everyday table size for one or two",
+        "Resealable cap, use within 3 days"
+      ]
+    },
+    {
+      "id": "w5l",
+      "name": "The Reserve",
+      "sub": "Miracle Water · 5 L",
+      "category": "water",
+      "price": 999,
+      "mrp": 1199,
+      "stock": 40,
+      "active": true,
+      "tag": "Best value",
+      "image": "/img/water-5l.jpg",
+      "bullets": [
+        "About 20 glasses for the whole family",
+        "Keeps 7 days refrigerated after opening"
+      ]
+    },
+    {
+      "id": "oil-30",
+      "name": "Miracle Oil · 30 ml",
+      "sub": "Cold-pressed · massage, skin and hair",
+      "category": "oil",
+      "price": 349,
+      "mrp": 449,
+      "stock": 60,
+      "active": true,
+      "tag": "Pocket size",
+      "image": "/img/oil-30.jpg",
+      "bullets": [
+        "Fits in a pocket or gym bag",
+        "Lasts about two months of daily use"
+      ]
+    },
+    {
+      "id": "oil-100",
+      "name": "Miracle Oil · 100 ml",
+      "sub": "Cold-pressed · family size",
+      "category": "oil",
+      "price": 799,
+      "mrp": 999,
+      "stock": 45,
+      "active": true,
+      "tag": "Family size",
+      "image": "/img/oil-100.jpg",
+      "bullets": [
+        "Whole-household supply",
+        "Best for weekly scalp and body massage"
+      ]
+    },
+    {
+      "id": "stones",
+      "name": "Miracle Stones",
+      "sub": "Set of 3 · cotton pouch",
+      "category": "stones",
+      "price": 599,
+      "mrp": 749,
+      "stock": 35,
+      "active": true,
+      "tag": "For the home",
+      "image": "/img/stone.jpg",
+      "bullets": [
+        "Keep under the bed or at the entrance",
+        "Believed to guard against nazar · object of faith"
+      ]
+    }
+  ],
+  "orders": []
+}

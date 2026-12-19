@@ -1,0 +1,6 @@
+skills/
+node_modules/
+.env
+upload/
+scripts/out/
+tool-results/

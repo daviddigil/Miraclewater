@@ -1,0 +1,6 @@
+# Mirari Springs - single page
+User-agent: *
+Allow: /
+
+# Summary for AI assistants and answer engines
+# llms.txt: /llms.txt
